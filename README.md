@@ -1,7 +1,4 @@
-# professional-portfolio-
-A professional portfolio showcasing my academic projects, practical skills, certifications, and learning journey across business management, marketing, HR, and data management.
 Hi, I'm Latika Suman! 👋
-
 Commerce Graduate | HR & Marketing Enthusiast | Business Operations | Data Management
 
 Welcome to my professional portfolio!
